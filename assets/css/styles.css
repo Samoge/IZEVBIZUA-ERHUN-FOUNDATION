@@ -628,3 +628,4 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); c
 /* Image logo */
 img.brand-mark { height: auto; object-fit: contain; }
 .gallery { grid-auto-flow: dense; }
+.footer-partner address { font-style: normal; color: #a7b6c3; margin-top: 4px; line-height: 1.5; }

@@ -238,3 +238,20 @@
     });
   }
 })();
+
+/* Open a development initiative when linked directly (e.g. programmes.html#water) */
+(function () {
+  function openFromHash() {
+    var id = window.location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (!el || el.tagName !== "DETAILS") return;
+    var all = document.querySelector('[data-dev-filter] [data-cat="all"]');
+    if (all && el.hidden) all.click();
+    el.open = true;
+    el.classList.add("in");
+    el.scrollIntoView({ block: "start" });
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+  window.addEventListener("load", openFromHash);
+})();
