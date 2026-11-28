@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Izevbizua Erhun Foundation website
 
 A static 5-page website (no build step). Open `index.html` in a browser, or upload the whole folder to any web host (Netlify, Vercel, cPanel, GitHub Pages).
@@ -38,3 +39,4 @@ Use only photos the Foundation took or has permission to use, with consent for a
 python -m http.server 5510
 ```
 Then open http://localhost:5510
+=======
