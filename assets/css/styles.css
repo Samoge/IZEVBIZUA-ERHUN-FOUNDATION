@@ -629,3 +629,21 @@ a.contact-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); c
 img.brand-mark { height: auto; object-fit: contain; }
 .gallery { grid-auto-flow: dense; }
 .footer-partner address { font-style: normal; color: #a7b6c3; margin-top: 4px; line-height: 1.5; }
+
+/* ---------- Founder ---------- */
+.founder { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.founder-photo { position: relative; }
+.founder-photo .photo { aspect-ratio: 3 / 4; box-shadow: var(--shadow-lg); border-radius: 220px 220px var(--radius-lg) var(--radius-lg); }
+.founder-photo .photo img { object-position: center 20%; }
+.founder-tag {
+  position: absolute; left: 50%; bottom: -18px; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
+  background: var(--coral); color: #fff; font-weight: 700; font-size: .9rem;
+  padding: 10px 20px; border-radius: 999px; box-shadow: var(--shadow);
+}
+.founder-tag svg { width: 18px; height: 18px; }
+.founder-role { font-weight: 700; letter-spacing: .04em; color: var(--teal); margin-top: -6px; }
+@media (max-width: 860px) {
+  .founder { grid-template-columns: 1fr; }
+  .founder-photo { max-width: 360px; margin: 0 auto 20px; width: 100%; }
+}
