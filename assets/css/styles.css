@@ -647,3 +647,28 @@ img.brand-mark { height: auto; object-fit: contain; }
   .founder { grid-template-columns: 1fr; }
   .founder-photo { max-width: 360px; margin: 0 auto 20px; width: 100%; }
 }
+
+/* ---------- Page hero with photo ---------- */
+.page-hero.has-bg {
+  background:
+    linear-gradient(90deg, rgba(9, 40, 45, .94) 0%, rgba(9, 50, 52, .82) 42%, rgba(9, 50, 52, .38) 100%),
+    var(--hero-img) center 35% / cover no-repeat,
+    var(--teal-dark);
+  padding-top: clamp(80px, 11vw, 150px);
+  padding-bottom: clamp(84px, 11vw, 140px);
+}
+.page-hero.has-bg::before, .page-hero.has-bg::after { opacity: .55; }
+.page-hero.has-bg .lead { color: #e1eceb; }
+.page-hero.has-bg h1 { text-shadow: 0 2px 18px rgba(0, 0, 0, .25); }
+@media (max-width: 760px) {
+  .page-hero.has-bg {
+    background:
+      linear-gradient(180deg, rgba(9, 40, 45, .86) 0%, rgba(9, 50, 52, .9) 100%),
+      var(--hero-img) center / cover no-repeat,
+      var(--teal-dark);
+  }
+}
+.hero-about { --hero-img: url("../img/banner-about.jpg"); }
+.hero-programmes { --hero-img: url("../img/banner-programmes.jpg"); }
+.hero-get-involved { --hero-img: url("../img/banner-get-involved.jpg"); }
+.hero-contact { --hero-img: url("../img/banner-contact.jpg"); }
